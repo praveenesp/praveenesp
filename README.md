@@ -1,35 +1,54 @@
-<h1 align="center">Hi 👋, I'm Praveen Eluri</h1>
-<h3 align="center">A passionate Software and Machine developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=praveenesp&label=Profile%20views&color=0e75b6&style=flat" alt="praveenesp" /> </p>
+# Eswara Satya Praveen Eluri
 
-<p align="left"> <a href="https://twitter.com/praveeneluri" target="blank"><img src="https://img.shields.io/twitter/follow/praveeneluri?logo=twitter&style=for-the-badge" alt="praveeneluri" /></a> </p>
+**Software Engineer | AI & Generative AI Portfolio | Healthcare Technology**
 
-- 🌱 I’m currently learning **React JS**
+[LinkedIn](https://linkedin.com/in/praveen-eluri-712748249) · [Email](mailto:eswarpraveen.eluri@gmail.com)
 
-- 💬 Ask me about **Machine Learning, Deep Learning**
+## About me
 
-- 📫 How to reach me **eswarpraveen.eluri@gmail.com**
+I'm a software engineer working in the healthcare domain, with a background in backend development, enterprise applications, and SQL. I'm building on that experience to develop practical AI applications with reliable APIs, evidence retrieval, evaluation, and human oversight.
 
-- 📄 Know about my experiences [RESUME](https://drive.google.com/file/d/1J6H7_y5UNPXmKH0uigSwdp2gOQVT4xB7/view?usp=drive_link)
+- **Professional experience:** C#, .NET, SQL Server, and healthcare enterprise applications.
+- **AI development:** Python, FastAPI, information retrieval, and LLM-assisted workflows.
+- **Currently exploring:** Retrieval-augmented generation (RAG), embeddings, vector databases, AI agents, and LLM evaluation.
+- **Career focus:** AI Engineer / Generative AI Engineer roles.
 
-- ⚡ Fun fact **I am friendly to talk**
+## Featured project
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/praveeneluri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="praveeneluri" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/praveen-eluri-712748249" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="praveen-eluri-712748249" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/eswarpraveeneluri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="eswarpraveeneluri" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/eswarpraveen_el1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="eswarpraveen_el1" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/praveenesp_10" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="praveenesp_10" height="30" width="40" /></a>
-</p>
+### [ClaimTrace — AI-assisted healthcare claims review](https://github.com/praveenesp/AI-Engineer)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"><a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/><a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+A portfolio application for reviewing synthetic healthcare claim denials against payer-specific policy evidence.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=praveenesp&show_icons=true&locale=en&layout=compact" alt="praveenesp" /></p>
+- Retrieves relevant policy excerpts and displays supporting citations.
+- Flags unsupported cases for manual verification.
+- Includes an authenticated review workbench and review history.
+- Provides optional OpenAI-based reranking with a lexical fallback.
+- Includes automated tests, a retrieval evaluation harness, Docker packaging, and CI.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=praveenesp&show_icons=true&locale=en" alt="praveenesp" /></p>
+**Stack:** Python · FastAPI · React · TypeScript · SQLite · OpenAI API (optional) · Docker
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=praveenesp&" alt="praveenesp" /></p>
+[Source code and setup](https://github.com/praveenesp/AI-Engineer) · [Architecture and project roadmap](https://github.com/praveenesp/AI-Engineer/blob/main/docs/PROJECT.md)
+
+> Independent portfolio demo using synthetic data only. Not a production healthcare system or a clinically validated application.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, C#, SQL |
+| Backend | .NET, FastAPI, REST APIs |
+| Data | SQL Server, SQLite |
+| AI & ML | Machine learning fundamentals, information retrieval, LLM integration |
+| Development | Git, GitHub, Docker |
+| Portfolio frontend | React, TypeScript |
+
+## Earlier projects & learning
+
+- [Brainihacks](https://github.com/praveenesp/Brainihacks) — healthcare dataset exploration.
+- [Machine-learning](https://github.com/praveenesp/Machine-learning) — community repository covering foundational ML algorithms.
+
+## Connect
+
+I'm interested in building AI applications that solve real business problems, particularly in healthcare and enterprise workflows.
+
+[LinkedIn](https://linkedin.com/in/praveen-eluri-712748249) · [GitHub repositories](https://github.com/praveenesp?tab=repositories) · [LeetCode](https://www.leetcode.com/praveenesp_10)
